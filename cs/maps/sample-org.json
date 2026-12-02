@@ -1,20 +1,8 @@
 {
-  "Assessed: Delivery Topology": {
-    "en": "Assessed: Delivery Topology",
-    "text": "Posouzeno: Delivery Topology",
-    "src": "ad2d74c1",
-    "status": "draft"
-  },
   "ERP Team-of-Teams": {
     "en": "ERP Team-of-Teams",
     "text": "ERP tým týmů",
     "src": "7f737aa9",
-    "status": "draft"
-  },
-  "Elevate: Delivery → Adaptive": {
-    "en": "Elevate: Delivery → Adaptive",
-    "text": "Elevate: Delivery → Adaptive",
-    "src": "91411c46",
     "status": "draft"
   },
   "Finance team": {
@@ -23,46 +11,16 @@
     "src": "d36b690a",
     "status": "draft"
   },
-  "Get the change going with Elevating Katas": {
-    "en": "Get the change going with Elevating Katas",
-    "text": "Rozjeďte změnu s Elevating Katas",
-    "src": "b716f0f0",
-    "status": "draft"
-  },
-  "Invoicing domain agent": {
-    "en": "Invoicing domain agent",
-    "text": "AI agent pro fakturaci",
-    "src": "65d71adb",
-    "status": "draft"
-  },
   "Invoicing team": {
     "en": "Invoicing team",
     "text": "Tým fakturace",
     "src": "fdf1fa14",
     "status": "draft"
   },
-  "Mapping status quo": {
-    "en": "Mapping status quo",
-    "text": "Mapování současného stavu",
-    "src": "049a2673",
-    "status": "draft"
-  },
   "Metering team": {
     "en": "Metering team",
     "text": "Tým měření",
     "src": "ceb60b21",
-    "status": "draft"
-  },
-  "Org goal: adaptiveness": {
-    "en": "Org goal: adaptiveness",
-    "text": "Cíl organizace: přizpůsobivost",
-    "src": "f071d74e",
-    "status": "draft"
-  },
-  "Org goal: predictable flow": {
-    "en": "Org goal: predictable flow",
-    "text": "Cíl organizace: předvídatelný tok",
-    "src": "6933b1be",
     "status": "draft"
   },
   "Product manager": {
@@ -75,18 +33,6 @@
     "en": "Sales ops",
     "text": "Obchodní provoz",
     "src": "4001da75",
-    "status": "draft"
-  },
-  "Sample OT Mapping": {
-    "en": "Sample OT Mapping",
-    "text": "Ukázkové OT mapování",
-    "src": "720a9b15",
-    "status": "draft"
-  },
-  "Target: Adaptive Topology": {
-    "en": "Target: Adaptive Topology",
-    "text": "Cíl: Adaptive Topology",
-    "src": "8a7c4b31",
     "status": "draft"
   }
 }
