@@ -161,16 +161,16 @@
     "src": "5ced6dd5",
     "status": "draft"
   },
-  "why.closer": {
-    "en": "Shape your organization’s intelligence. ==10x the impact.==",
-    "text": "Form organisasjonens intelligens. ==10x effekten.==",
-    "src": "a5802364",
+  "why.cta.label": {
+    "en": "Strategic AI Adoption →",
+    "text": "Strategisk innføring av KI →",
+    "src": "d921bca1",
     "status": "draft"
   },
   "why.heading": {
-    "en": "The agentic age runs on ==org design==.",
-    "text": "Den agentiske tidsalderen går på ==organisasjonsdesign==.",
-    "src": "6b094299",
+    "en": "The agentic age runs on ==org redesign==.",
+    "text": "Den agentiske tidsalderen går på ==organisasjonsredesign==.",
+    "src": "3a25992e",
     "status": "draft"
   },
   "why.image.alt": {
@@ -186,21 +186,27 @@
     "status": "draft"
   },
   "why.paragraphs.0": {
-    "en": "Inside narrow [mandates](term:mandate), **AI speeds up each individual and team** while the system stays stuck — more motion, more output, same performance.",
-    "text": "Innenfor trange [mandater](term:mandate) **gjør KI hver enkelt og hvert team raskere**, mens systemet står fast — mer bevegelse, mer output, samme ytelse.",
-    "src": "892b0b13",
+    "en": "What does it take to turn the potential of agentic AI into organizational performance?",
+    "text": "Hva skal til for å gjøre potensialet i agentisk KI om til organisatorisk ytelse?",
+    "src": "658b6f59",
     "status": "draft"
   },
   "why.paragraphs.1": {
-    "en": "A [Ferrari effect](term:ferrari-effect): swap every car in a traffic jam for a Ferrari and the jam stays. Fix the road first.",
-    "text": "En [Ferrari effect](term:ferrari-effect): bytt ut alle bilene i en trafikkork med Ferrarier, og køen blir stående. Fiks veien først.",
-    "src": "d50f8ea0",
+    "en": "Inside narrow [mandates](term:mandate), **AI speeds up each individual and team** while the system stays stuck: more motion, more output, same performance.",
+    "text": "Innenfor trange [mandater](term:mandate) **gjør KI hver enkelt og hvert team raskere**, mens systemet står fast: mer bevegelse, mer output, samme ytelse.",
+    "src": "06ac21cb",
     "status": "draft"
   },
   "why.paragraphs.2": {
-    "en": "**Org Topologies** helps fix the road**:** see your org design, choose what to optimize for, and change it step by step — so AI’s speed turns into business results and human intelligence shines.",
-    "text": "**Org Topologies** hjelper deg å fikse veien**:** se organisasjonsdesignet ditt, velg hva du vil optimalisere for, og endre det steg for steg — slik at farten fra KI blir til forretningsresultater og menneskelig intelligens kommer til sin rett.",
-    "src": "b3e8f3b9",
+    "en": "This is the [Ferrari effect](term:ferrari-effect). Swap every car in a traffic jam for a Ferrari, and the jam stays. To get moving, fix the road first.",
+    "text": "Dette er [Ferrari effect](term:ferrari-effect). Bytt ut alle bilene i en trafikkork med Ferrarier, og køen blir stående. Vil du komme deg videre, må du fikse veien først.",
+    "src": "7945cb25",
+    "status": "draft"
+  },
+  "why.paragraphs.3": {
+    "en": "**Org Topologies** guides [strategic AI adoption](term:strategic-ai). Don’t let AI amplify your historical limitations. First redesign your organization with org models that fit the agentic age, then let AI amplify that.",
+    "text": "**Org Topologies** veileder [strategisk innføring av KI](term:strategic-ai). Ikke la KI forsterke begrensningene du har arvet fra fortiden. Redesign først organisasjonen din med organisasjonsmodeller som passer den agentiske tidsalderen, og la deretter KI forsterke det.",
+    "src": "687adb0c",
     "status": "draft"
   }
 }

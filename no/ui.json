@@ -335,6 +335,12 @@
     "src": "909cb811",
     "status": "draft"
   },
+  "nav.primary.book.shops.label": {
+    "en": "More Shops",
+    "text": "Flere butikker",
+    "src": "80931166",
+    "status": "draft"
+  },
   "nav.primary.community.join.linkedin.label": {
     "en": "Follow on LinkedIn",
     "text": "Følg på LinkedIn",
@@ -473,6 +479,12 @@
     "src": "06447a42",
     "status": "draft"
   },
+  "nav.primary.strategic-ai.label": {
+    "en": "Strategic AI",
+    "text": "Strategisk KI",
+    "src": "c359d30a",
+    "status": "draft"
+  },
   "nav.primary.summit.label": {
     "en": "Org Design Summit",
     "text": "Org Design Summit",
@@ -495,12 +507,6 @@
     "en": "We know some translated texts are not perfect. You can help improve them: select any text on the page and suggest a better version.",
     "text": "Vi vet at noen oversatte tekster ikke er perfekte. Du kan hjelpe oss å forbedre dem: marker en tekst på siden og foreslå en bedre versjon.",
     "src": "e58e030d",
-    "status": "draft"
-  },
-  "nav.primary.book.shops.label": {
-    "en": "More Shops",
-    "text": "Flere butikker",
-    "src": "80931166",
     "status": "draft"
   }
 }

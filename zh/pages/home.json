@@ -161,16 +161,16 @@
     "src": "5ced6dd5",
     "status": "draft"
   },
-  "why.closer": {
-    "en": "Shape your organization’s intelligence. ==10x the impact.==",
-    "text": "塑造组织的智能。==让影响力提升 10 倍。==",
-    "src": "a5802364",
+  "why.cta.label": {
+    "en": "Strategic AI Adoption →",
+    "text": "战略性引入 AI →",
+    "src": "d921bca1",
     "status": "draft"
   },
   "why.heading": {
-    "en": "The agentic age runs on ==org design==.",
-    "text": "智能体时代靠==组织设计==运转。",
-    "src": "6b094299",
+    "en": "The agentic age runs on ==org redesign==.",
+    "text": "智能体时代靠==重新设计组织==运转。",
+    "src": "3a25992e",
     "status": "draft"
   },
   "why.image.alt": {
@@ -186,21 +186,27 @@
     "status": "draft"
   },
   "why.paragraphs.0": {
-    "en": "Inside narrow [mandates](term:mandate), **AI speeds up each individual and team** while the system stays stuck — more motion, more output, same performance.",
-    "text": "在狭窄的[权责](term:mandate)之内，**AI 让每个人和每个团队都更快**，而系统依然卡住：动作更多，产出更多，绩效不变。",
-    "src": "892b0b13",
+    "en": "What does it take to turn the potential of agentic AI into organizational performance?",
+    "text": "怎样才能把智能体 AI 的潜力转化为组织绩效？",
+    "src": "658b6f59",
     "status": "draft"
   },
   "why.paragraphs.1": {
-    "en": "A [Ferrari effect](term:ferrari-effect): swap every car in a traffic jam for a Ferrari and the jam stays. Fix the road first.",
-    "text": "这就是 [Ferrari effect](term:ferrari-effect)：把堵车队伍里的每辆车都换成法拉利，堵车照旧。先修路。",
-    "src": "d50f8ea0",
+    "en": "Inside narrow [mandates](term:mandate), **AI speeds up each individual and team** while the system stays stuck: more motion, more output, same performance.",
+    "text": "在狭窄的[权责](term:mandate)之内，**AI 让每个人和每个团队都更快**，而系统依然卡住：动作更多，产出更多，绩效不变。",
+    "src": "06ac21cb",
     "status": "draft"
   },
   "why.paragraphs.2": {
-    "en": "**Org Topologies** helps fix the road**:** see your org design, choose what to optimize for, and change it step by step — so AI’s speed turns into business results and human intelligence shines.",
-    "text": "**Org Topologies** 帮您修路**：**看清您的组织设计，选择要优化的目标，一步一步改变它，让 AI 的速度转化为业务成果，让人的智慧大放异彩。",
-    "src": "b3e8f3b9",
+    "en": "This is the [Ferrari effect](term:ferrari-effect). Swap every car in a traffic jam for a Ferrari, and the jam stays. To get moving, fix the road first.",
+    "text": "这就是 [Ferrari effect](term:ferrari-effect)。把堵车队伍里的每辆车都换成法拉利，堵车照旧。要想走起来，先修路。",
+    "src": "7945cb25",
+    "status": "draft"
+  },
+  "why.paragraphs.3": {
+    "en": "**Org Topologies** guides [strategic AI adoption](term:strategic-ai). Don’t let AI amplify your historical limitations. First redesign your organization with org models that fit the agentic age, then let AI amplify that.",
+    "text": "**Org Topologies** 为[战略性引入 AI](term:strategic-ai)指明方向。别让 AI 放大您历史遗留的局限。先用适合智能体时代的组织模式重新设计您的组织，再让 AI 去放大它。",
+    "src": "687adb0c",
     "status": "draft"
   }
 }

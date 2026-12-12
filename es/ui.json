@@ -335,6 +335,12 @@
     "src": "909cb811",
     "status": "draft"
   },
+  "nav.primary.book.shops.label": {
+    "en": "More Shops",
+    "text": "Más tiendas",
+    "src": "80931166",
+    "status": "draft"
+  },
   "nav.primary.community.join.linkedin.label": {
     "en": "Follow on LinkedIn",
     "text": "Síguenos en LinkedIn",
@@ -473,6 +479,12 @@
     "src": "06447a42",
     "status": "draft"
   },
+  "nav.primary.strategic-ai.label": {
+    "en": "Strategic AI",
+    "text": "IA estratégica",
+    "src": "c359d30a",
+    "status": "draft"
+  },
   "nav.primary.summit.label": {
     "en": "Org Design Summit",
     "text": "Org Design Summit",
@@ -495,12 +507,6 @@
     "en": "We know some translated texts are not perfect. You can help improve them: select any text on the page and suggest a better version.",
     "text": "Sabemos que algunos textos traducidos no son perfectos. Puedes ayudar a mejorarlos: selecciona cualquier texto de la página y sugiere una versión mejor.",
     "src": "e58e030d",
-    "status": "draft"
-  },
-  "nav.primary.book.shops.label": {
-    "en": "More Shops",
-    "text": "Más tiendas",
-    "src": "80931166",
     "status": "draft"
   }
 }

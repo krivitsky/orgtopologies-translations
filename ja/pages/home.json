@@ -161,16 +161,16 @@
     "src": "5ced6dd5",
     "status": "draft"
   },
-  "why.closer": {
-    "en": "Shape your organization’s intelligence. ==10x the impact.==",
-    "text": "組織のインテリジェンスを形づくる。==インパクトを10倍に。==",
-    "src": "a5802364",
+  "why.cta.label": {
+    "en": "Strategic AI Adoption →",
+    "text": "戦略的なAI導入 →",
+    "src": "d921bca1",
     "status": "draft"
   },
   "why.heading": {
-    "en": "The agentic age runs on ==org design==.",
-    "text": "エージェントの時代は、==組織設計==で決まる。",
-    "src": "6b094299",
+    "en": "The agentic age runs on ==org redesign==.",
+    "text": "エージェントの時代は、==組織の再設計==で決まる。",
+    "src": "3a25992e",
     "status": "draft"
   },
   "why.image.alt": {
@@ -186,21 +186,27 @@
     "status": "draft"
   },
   "why.paragraphs.0": {
-    "en": "Inside narrow [mandates](term:mandate), **AI speeds up each individual and team** while the system stays stuck — more motion, more output, same performance.",
-    "text": "狭い[マンデート](term:mandate)の中では、**AIは個人やチームを速くするだけ**で、システムは動かないままです。動きも出力も増えるのに、成果は変わりません。",
-    "src": "892b0b13",
+    "en": "What does it take to turn the potential of agentic AI into organizational performance?",
+    "text": "エージェント型AIの可能性を組織の成果につなげるには、何が必要でしょうか。",
+    "src": "658b6f59",
     "status": "draft"
   },
   "why.paragraphs.1": {
-    "en": "A [Ferrari effect](term:ferrari-effect): swap every car in a traffic jam for a Ferrari and the jam stays. Fix the road first.",
-    "text": "いわば[フェラーリ効果](term:ferrari-effect)です。渋滞の車をすべてフェラーリに替えても、渋滞はなくなりません。先に道を直す必要があります。",
-    "src": "d50f8ea0",
+    "en": "Inside narrow [mandates](term:mandate), **AI speeds up each individual and team** while the system stays stuck: more motion, more output, same performance.",
+    "text": "狭い[マンデート](term:mandate)の中では、**AIは個人やチームを速くするだけ**で、システムは動かないままです。動きも出力も増えるのに、成果は変わりません。",
+    "src": "06ac21cb",
     "status": "draft"
   },
   "why.paragraphs.2": {
-    "en": "**Org Topologies** helps fix the road**:** see your org design, choose what to optimize for, and change it step by step — so AI’s speed turns into business results and human intelligence shines.",
-    "text": "**Org Topologies** は、その道を直す手助けをします**。**自分たちの組織設計を見て、何を最適化するかを選び、一歩ずつ変えていく。そうすればAIの速さが事業の成果につながり、人間の知性が輝きます。",
-    "src": "b3e8f3b9",
+    "en": "This is the [Ferrari effect](term:ferrari-effect). Swap every car in a traffic jam for a Ferrari, and the jam stays. To get moving, fix the road first.",
+    "text": "これが[フェラーリ効果](term:ferrari-effect)です。渋滞の車をすべてフェラーリに替えても、渋滞はなくなりません。前に進むには、まず道を直すことです。",
+    "src": "7945cb25",
+    "status": "draft"
+  },
+  "why.paragraphs.3": {
+    "en": "**Org Topologies** guides [strategic AI adoption](term:strategic-ai). Don’t let AI amplify your historical limitations. First redesign your organization with org models that fit the agentic age, then let AI amplify that.",
+    "text": "**Org Topologies** は[戦略的なAI導入](term:strategic-ai)の道筋を示します。これまでの組織が抱えてきた限界を、AIで増幅させてはいけません。まず、エージェント時代に合った組織モデルで組織を再設計する。AIで増幅させるのは、そのあとです。",
+    "src": "687adb0c",
     "status": "draft"
   }
 }

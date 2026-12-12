@@ -161,16 +161,16 @@
     "src": "5ced6dd5",
     "status": "draft"
   },
-  "why.closer": {
-    "en": "Shape your organization’s intelligence. ==10x the impact.==",
-    "text": "Molde a inteligência da sua organização. ==Multiplique o impacto por 10.==",
-    "src": "a5802364",
+  "why.cta.label": {
+    "en": "Strategic AI Adoption →",
+    "text": "Adoção estratégica de IA →",
+    "src": "d921bca1",
     "status": "draft"
   },
   "why.heading": {
-    "en": "The agentic age runs on ==org design==.",
-    "text": "A era agêntica funciona com ==design organizacional==.",
-    "src": "6b094299",
+    "en": "The agentic age runs on ==org redesign==.",
+    "text": "A era agêntica funciona com ==redesenho organizacional==.",
+    "src": "3a25992e",
     "status": "draft"
   },
   "why.image.alt": {
@@ -186,21 +186,27 @@
     "status": "draft"
   },
   "why.paragraphs.0": {
-    "en": "Inside narrow [mandates](term:mandate), **AI speeds up each individual and team** while the system stays stuck — more motion, more output, same performance.",
-    "text": "Dentro de [mandatos](term:mandate) estreitos, **a IA acelera cada indivíduo e cada equipe**, mas o sistema continua travado: mais movimento, mais produção, o mesmo desempenho.",
-    "src": "892b0b13",
+    "en": "What does it take to turn the potential of agentic AI into organizational performance?",
+    "text": "O que é preciso para transformar o potencial da IA agêntica em desempenho organizacional?",
+    "src": "658b6f59",
     "status": "draft"
   },
   "why.paragraphs.1": {
-    "en": "A [Ferrari effect](term:ferrari-effect): swap every car in a traffic jam for a Ferrari and the jam stays. Fix the road first.",
-    "text": "Um [Ferrari effect](term:ferrari-effect): troque todos os carros de um engarrafamento por Ferraris e o engarrafamento continua. Conserte primeiro a estrada.",
-    "src": "d50f8ea0",
+    "en": "Inside narrow [mandates](term:mandate), **AI speeds up each individual and team** while the system stays stuck: more motion, more output, same performance.",
+    "text": "Dentro de [mandatos](term:mandate) estreitos, **a IA acelera cada indivíduo e cada equipe**, mas o sistema continua travado: mais movimento, mais produção, o mesmo desempenho.",
+    "src": "06ac21cb",
     "status": "draft"
   },
   "why.paragraphs.2": {
-    "en": "**Org Topologies** helps fix the road**:** see your org design, choose what to optimize for, and change it step by step — so AI’s speed turns into business results and human intelligence shines.",
-    "text": "**Org Topologies** ajuda a consertar a estrada**:** veja o design da sua organização, escolha o que otimizar e mude passo a passo, para que a velocidade da IA vire resultado de negócio e a inteligência humana brilhe.",
-    "src": "b3e8f3b9",
+    "en": "This is the [Ferrari effect](term:ferrari-effect). Swap every car in a traffic jam for a Ferrari, and the jam stays. To get moving, fix the road first.",
+    "text": "Esse é o [Ferrari effect](term:ferrari-effect). Troque todos os carros de um engarrafamento por Ferraris e o engarrafamento continua. Para sair do lugar, conserte primeiro a estrada.",
+    "src": "7945cb25",
+    "status": "draft"
+  },
+  "why.paragraphs.3": {
+    "en": "**Org Topologies** guides [strategic AI adoption](term:strategic-ai). Don’t let AI amplify your historical limitations. First redesign your organization with org models that fit the agentic age, then let AI amplify that.",
+    "text": "**Org Topologies** orienta a [adoção estratégica de IA](term:strategic-ai). Não deixe a IA amplificar as limitações que você herdou do passado. Primeiro redesenhe sua organização com modelos organizacionais adequados à era agêntica e depois deixe a IA amplificar isso.",
+    "src": "687adb0c",
     "status": "draft"
   }
 }

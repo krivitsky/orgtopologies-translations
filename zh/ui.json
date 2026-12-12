@@ -335,6 +335,12 @@
     "src": "909cb811",
     "status": "draft"
   },
+  "nav.primary.book.shops.label": {
+    "en": "More Shops",
+    "text": "更多商店",
+    "src": "80931166",
+    "status": "draft"
+  },
   "nav.primary.community.join.linkedin.label": {
     "en": "Follow on LinkedIn",
     "text": "关注 LinkedIn",
@@ -473,6 +479,12 @@
     "src": "06447a42",
     "status": "draft"
   },
+  "nav.primary.strategic-ai.label": {
+    "en": "Strategic AI",
+    "text": "战略性 AI",
+    "src": "c359d30a",
+    "status": "draft"
+  },
   "nav.primary.summit.label": {
     "en": "Org Design Summit",
     "text": "Org Design Summit",
@@ -495,12 +507,6 @@
     "en": "We know some translated texts are not perfect. You can help improve them: select any text on the page and suggest a better version.",
     "text": "我们知道部分译文还不够完美。欢迎帮助改进：选中页面上的任意文字，提出更好的版本。",
     "src": "e58e030d",
-    "status": "draft"
-  },
-  "nav.primary.book.shops.label": {
-    "en": "More Shops",
-    "text": "更多商店",
-    "src": "80931166",
     "status": "draft"
   }
 }

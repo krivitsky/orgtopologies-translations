@@ -161,16 +161,16 @@
     "src": "5ced6dd5",
     "status": "draft"
   },
-  "why.closer": {
-    "en": "Shape your organization’s intelligence. ==10x the impact.==",
-    "text": "Формуйте інтелект своєї організації. ==Збільште вплив у 10 разів.==",
-    "src": "a5802364",
+  "why.cta.label": {
+    "en": "Strategic AI Adoption →",
+    "text": "Стратегічне впровадження ШІ →",
+    "src": "d921bca1",
     "status": "draft"
   },
   "why.heading": {
-    "en": "The agentic age runs on ==org design==.",
-    "text": "Агентна доба тримається на ==оргдизайні==.",
-    "src": "6b094299",
+    "en": "The agentic age runs on ==org redesign==.",
+    "text": "Агентна доба тримається на ==перепроєктуванні організації==.",
+    "src": "3a25992e",
     "status": "draft"
   },
   "why.image.alt": {
@@ -186,21 +186,27 @@
     "status": "draft"
   },
   "why.paragraphs.0": {
-    "en": "Inside narrow [mandates](term:mandate), **AI speeds up each individual and team** while the system stays stuck — more motion, more output, same performance.",
-    "text": "У вузьких [мандатах](term:mandate) **ШІ прискорює кожну людину й команду**, а система стоїть на місці — більше руху, більше випуску, та сама продуктивність.",
-    "src": "892b0b13",
+    "en": "What does it take to turn the potential of agentic AI into organizational performance?",
+    "text": "Що потрібно, щоб потенціал агентного ШІ перетворився на результативність організації?",
+    "src": "658b6f59",
     "status": "draft"
   },
   "why.paragraphs.1": {
-    "en": "A [Ferrari effect](term:ferrari-effect): swap every car in a traffic jam for a Ferrari and the jam stays. Fix the road first.",
-    "text": "[Ефект Ferrari](term:ferrari-effect): пересадіть усіх у заторі на Ferrari — затор нікуди не дінеться. Спершу полагодьте дорогу.",
-    "src": "d50f8ea0",
+    "en": "Inside narrow [mandates](term:mandate), **AI speeds up each individual and team** while the system stays stuck: more motion, more output, same performance.",
+    "text": "У вузьких [мандатах](term:mandate) **ШІ прискорює кожну людину й команду**, а система стоїть на місці: більше руху, більше випуску, та сама продуктивність.",
+    "src": "06ac21cb",
     "status": "draft"
   },
   "why.paragraphs.2": {
-    "en": "**Org Topologies** helps fix the road**:** see your org design, choose what to optimize for, and change it step by step — so AI’s speed turns into business results and human intelligence shines.",
-    "text": "**Org Topologies** допомагає полагодити дорогу**:** побачте свій оргдизайн, оберіть, що оптимізувати, і змінюйте його крок за кроком — щоб швидкість ШІ стала бізнес-результатом, а людський інтелект засяяв.",
-    "src": "b3e8f3b9",
+    "en": "This is the [Ferrari effect](term:ferrari-effect). Swap every car in a traffic jam for a Ferrari, and the jam stays. To get moving, fix the road first.",
+    "text": "Це [ефект Ferrari](term:ferrari-effect). Пересадіть усіх у заторі на Ferrari, і затор нікуди не дінеться. Щоб рушити з місця, спершу полагодьте дорогу.",
+    "src": "7945cb25",
+    "status": "draft"
+  },
+  "why.paragraphs.3": {
+    "en": "**Org Topologies** guides [strategic AI adoption](term:strategic-ai). Don’t let AI amplify your historical limitations. First redesign your organization with org models that fit the agentic age, then let AI amplify that.",
+    "text": "**Org Topologies** — орієнтир для [стратегічного впровадження ШІ](term:strategic-ai). Не дайте ШІ посилити обмеження, що дісталися вам від минулого. Спершу перепроєктуйте організацію за організаційними моделями, що пасують агентній добі, і лише тоді дайте ШІ її підсилити.",
+    "src": "687adb0c",
     "status": "draft"
   }
 }
