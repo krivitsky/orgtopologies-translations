@@ -162,9 +162,9 @@
     "status": "draft"
   },
   "why.cta.label": {
-    "en": "Strategic AI Adoption →",
-    "text": "Strategické zavádění AI →",
-    "src": "d921bca1",
+    "en": "How to Adopt AI Strategically →",
+    "text": "Jak zavádět AI strategicky →",
+    "src": "09c00190",
     "status": "draft"
   },
   "why.heading": {
@@ -192,9 +192,9 @@
     "status": "draft"
   },
   "why.paragraphs.1": {
-    "en": "Inside narrow [mandates](term:mandate), **AI speeds up each individual and team** while the system stays stuck: more motion, more output, same performance.",
-    "text": "V úzkých [mandátech](term:mandate) **AI zrychluje každého jednotlivce i tým**, zatímco systém uvázl na místě: víc pohybu, víc výstupů, stejný výkon.",
-    "src": "06ac21cb",
+    "en": "Inside narrow [mandates](term:mandate), **AI speeds up each individual and team** while the system stays stuck: more motion, more output, more cost, same performance.",
+    "text": "V úzkých [mandátech](term:mandate) **AI zrychluje každého jednotlivce i tým**, zatímco systém uvázl na místě: víc pohybu, víc výstupů, vyšší náklady, stejný výkon.",
+    "src": "7651d8ae",
     "status": "draft"
   },
   "why.paragraphs.2": {
@@ -204,9 +204,9 @@
     "status": "draft"
   },
   "why.paragraphs.3": {
-    "en": "**Org Topologies** guides [strategic AI adoption](term:strategic-ai). Don’t let AI amplify your historical limitations. First redesign your organization with org models that fit the agentic age, then let AI amplify that.",
-    "text": "**Org Topologies** provází [strategickým zaváděním AI](term:strategic-ai). Nenechte AI zesilovat omezení, která jste si nesli z minulosti. Nejdřív přestavte svou organizaci podle organizačních modelů, které odpovídají agentnímu věku, a teprve pak nechte AI zesílit právě to.",
-    "src": "687adb0c",
+    "en": "That is why **Org Topologies** calls for [strategic AI adoption](term:strategic-ai). Sprinkling AI licenses over old structures and hoping for a miracle won’t do it. Start by redesigning your organization with org models that fit the agentic age, then let AI amplify the new capabilities you gain.",
+    "text": "Proto **Org Topologies** vyzývá ke [strategickému zavádění AI](term:strategic-ai). Posypat staré struktury licencemi na AI a doufat v zázrak nestačí. Začněte tím, že svou organizaci přestavíte podle organizačních modelů, které odpovídají agentnímu věku, a pak nechte AI zesílit nové schopnosti, které získáte.",
+    "src": "dad04137",
     "status": "draft"
   }
 }

@@ -162,9 +162,9 @@
     "status": "draft"
   },
   "why.cta.label": {
-    "en": "Strategic AI Adoption →",
-    "text": "Strategiskt införande av AI →",
-    "src": "d921bca1",
+    "en": "How to Adopt AI Strategically →",
+    "text": "Så inför du AI strategiskt →",
+    "src": "09c00190",
     "status": "draft"
   },
   "why.heading": {
@@ -192,9 +192,9 @@
     "status": "draft"
   },
   "why.paragraphs.1": {
-    "en": "Inside narrow [mandates](term:mandate), **AI speeds up each individual and team** while the system stays stuck: more motion, more output, same performance.",
-    "text": "Inom snäva [mandat](term:mandate) **gör AI varje individ och team snabbare** medan systemet står fast: mer rörelse, mer output, samma prestation.",
-    "src": "06ac21cb",
+    "en": "Inside narrow [mandates](term:mandate), **AI speeds up each individual and team** while the system stays stuck: more motion, more output, more cost, same performance.",
+    "text": "Inom snäva [mandat](term:mandate) **gör AI varje individ och team snabbare** medan systemet står fast: mer rörelse, mer output, högre kostnader, samma prestation.",
+    "src": "7651d8ae",
     "status": "draft"
   },
   "why.paragraphs.2": {
@@ -204,9 +204,9 @@
     "status": "draft"
   },
   "why.paragraphs.3": {
-    "en": "**Org Topologies** guides [strategic AI adoption](term:strategic-ai). Don’t let AI amplify your historical limitations. First redesign your organization with org models that fit the agentic age, then let AI amplify that.",
-    "text": "**Org Topologies** vägleder [strategiskt införande av AI](term:strategic-ai). Låt inte AI förstärka de begränsningar du har ärvt från tidigare. Designa först om din organisation med organisationsmodeller som passar den agentiska eran, och låt sedan AI förstärka det.",
-    "src": "687adb0c",
+    "en": "That is why **Org Topologies** calls for [strategic AI adoption](term:strategic-ai). Sprinkling AI licenses over old structures and hoping for a miracle won’t do it. Start by redesigning your organization with org models that fit the agentic age, then let AI amplify the new capabilities you gain.",
+    "text": "Därför förespråkar **Org Topologies** ett [strategiskt införande av AI](term:strategic-ai). Det räcker inte att strö AI-licenser över gamla strukturer och hoppas på ett mirakel. Börja med att designa om din organisation med organisationsmodeller som passar den agentiska eran, och låt sedan AI förstärka de nya förmågor du får.",
+    "src": "dad04137",
     "status": "draft"
   }
 }

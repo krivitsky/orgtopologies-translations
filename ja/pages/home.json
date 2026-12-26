@@ -162,9 +162,9 @@
     "status": "draft"
   },
   "why.cta.label": {
-    "en": "Strategic AI Adoption →",
-    "text": "戦略的なAI導入 →",
-    "src": "d921bca1",
+    "en": "How to Adopt AI Strategically →",
+    "text": "AIを戦略的に導入するには →",
+    "src": "09c00190",
     "status": "draft"
   },
   "why.heading": {
@@ -192,9 +192,9 @@
     "status": "draft"
   },
   "why.paragraphs.1": {
-    "en": "Inside narrow [mandates](term:mandate), **AI speeds up each individual and team** while the system stays stuck: more motion, more output, same performance.",
-    "text": "狭い[マンデート](term:mandate)の中では、**AIは個人やチームを速くするだけ**で、システムは動かないままです。動きも出力も増えるのに、成果は変わりません。",
-    "src": "06ac21cb",
+    "en": "Inside narrow [mandates](term:mandate), **AI speeds up each individual and team** while the system stays stuck: more motion, more output, more cost, same performance.",
+    "text": "狭い[マンデート](term:mandate)の中では、**AIは個人やチームを速くするだけ**で、システムは動かないままです。動きも出力もコストも増えるのに、成果は変わりません。",
+    "src": "7651d8ae",
     "status": "draft"
   },
   "why.paragraphs.2": {
@@ -204,9 +204,9 @@
     "status": "draft"
   },
   "why.paragraphs.3": {
-    "en": "**Org Topologies** guides [strategic AI adoption](term:strategic-ai). Don’t let AI amplify your historical limitations. First redesign your organization with org models that fit the agentic age, then let AI amplify that.",
-    "text": "**Org Topologies** は[戦略的なAI導入](term:strategic-ai)の道筋を示します。これまでの組織が抱えてきた限界を、AIで増幅させてはいけません。まず、エージェント時代に合った組織モデルで組織を再設計する。AIで増幅させるのは、そのあとです。",
-    "src": "687adb0c",
+    "en": "That is why **Org Topologies** calls for [strategic AI adoption](term:strategic-ai). Sprinkling AI licenses over old structures and hoping for a miracle won’t do it. Start by redesigning your organization with org models that fit the agentic age, then let AI amplify the new capabilities you gain.",
+    "text": "だからこそ **Org Topologies** は[戦略的なAI導入](term:strategic-ai)を呼びかけています。古い組織構造にAIのライセンスをばらまいて奇跡を待っても、うまくいきません。まず、エージェント時代に合った組織モデルで組織を再設計しましょう。そのうえで、新たに得た能力をAIで増幅させます。",
+    "src": "dad04137",
     "status": "draft"
   }
 }

@@ -162,9 +162,9 @@
     "status": "draft"
   },
   "why.cta.label": {
-    "en": "Strategic AI Adoption →",
-    "text": "战略性引入 AI →",
-    "src": "d921bca1",
+    "en": "How to Adopt AI Strategically →",
+    "text": "如何战略性地引入 AI →",
+    "src": "09c00190",
     "status": "draft"
   },
   "why.heading": {
@@ -192,9 +192,9 @@
     "status": "draft"
   },
   "why.paragraphs.1": {
-    "en": "Inside narrow [mandates](term:mandate), **AI speeds up each individual and team** while the system stays stuck: more motion, more output, same performance.",
-    "text": "在狭窄的[权责](term:mandate)之内，**AI 让每个人和每个团队都更快**，而系统依然卡住：动作更多，产出更多，绩效不变。",
-    "src": "06ac21cb",
+    "en": "Inside narrow [mandates](term:mandate), **AI speeds up each individual and team** while the system stays stuck: more motion, more output, more cost, same performance.",
+    "text": "在狭窄的[权责](term:mandate)之内，**AI 让每个人和每个团队都更快**，而系统依然卡住：动作更多，产出更多，成本更高，绩效不变。",
+    "src": "7651d8ae",
     "status": "draft"
   },
   "why.paragraphs.2": {
@@ -204,9 +204,9 @@
     "status": "draft"
   },
   "why.paragraphs.3": {
-    "en": "**Org Topologies** guides [strategic AI adoption](term:strategic-ai). Don’t let AI amplify your historical limitations. First redesign your organization with org models that fit the agentic age, then let AI amplify that.",
-    "text": "**Org Topologies** 为[战略性引入 AI](term:strategic-ai)指明方向。别让 AI 放大您历史遗留的局限。先用适合智能体时代的组织模式重新设计您的组织，再让 AI 去放大它。",
-    "src": "687adb0c",
+    "en": "That is why **Org Topologies** calls for [strategic AI adoption](term:strategic-ai). Sprinkling AI licenses over old structures and hoping for a miracle won’t do it. Start by redesigning your organization with org models that fit the agentic age, then let AI amplify the new capabilities you gain.",
+    "text": "因此，**Org Topologies** 倡导[战略性引入 AI](term:strategic-ai)。把 AI 许可证撒在旧结构上，然后期待奇迹，是行不通的。先用适合智能体时代的组织模式重新设计您的组织，再让 AI 放大您获得的新能力。",
+    "src": "dad04137",
     "status": "draft"
   }
 }

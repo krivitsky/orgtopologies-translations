@@ -162,9 +162,9 @@
     "status": "draft"
   },
   "why.cta.label": {
-    "en": "Strategic AI Adoption →",
-    "text": "Adopción estratégica de la IA →",
-    "src": "d921bca1",
+    "en": "How to Adopt AI Strategically →",
+    "text": "Cómo adoptar la IA de forma estratégica →",
+    "src": "09c00190",
     "status": "draft"
   },
   "why.heading": {
@@ -192,9 +192,9 @@
     "status": "draft"
   },
   "why.paragraphs.1": {
-    "en": "Inside narrow [mandates](term:mandate), **AI speeds up each individual and team** while the system stays stuck: more motion, more output, same performance.",
-    "text": "Dentro de [mandatos](term:mandate) estrechos, **la IA acelera a cada persona y a cada equipo** mientras el sistema sigue atascado: más movimiento, más producción, el mismo rendimiento.",
-    "src": "06ac21cb",
+    "en": "Inside narrow [mandates](term:mandate), **AI speeds up each individual and team** while the system stays stuck: more motion, more output, more cost, same performance.",
+    "text": "Dentro de [mandatos](term:mandate) estrechos, **la IA acelera a cada persona y a cada equipo** mientras el sistema sigue atascado: más movimiento, más producción, más costes, el mismo rendimiento.",
+    "src": "7651d8ae",
     "status": "draft"
   },
   "why.paragraphs.2": {
@@ -204,9 +204,9 @@
     "status": "draft"
   },
   "why.paragraphs.3": {
-    "en": "**Org Topologies** guides [strategic AI adoption](term:strategic-ai). Don’t let AI amplify your historical limitations. First redesign your organization with org models that fit the agentic age, then let AI amplify that.",
-    "text": "**Org Topologies** guía la [adopción estratégica de la IA](term:strategic-ai). No dejes que la IA amplifique las limitaciones que arrastras del pasado. Primero rediseña tu organización con modelos organizativos adecuados a la era agéntica y luego deja que la IA amplifique eso.",
-    "src": "687adb0c",
+    "en": "That is why **Org Topologies** calls for [strategic AI adoption](term:strategic-ai). Sprinkling AI licenses over old structures and hoping for a miracle won’t do it. Start by redesigning your organization with org models that fit the agentic age, then let AI amplify the new capabilities you gain.",
+    "text": "Por eso **Org Topologies** apuesta por la [adopción estratégica de la IA](term:strategic-ai). No basta con espolvorear licencias de IA sobre estructuras antiguas y esperar un milagro. Empieza por rediseñar tu organización con modelos organizativos adecuados a la era agéntica y luego deja que la IA amplifique las nuevas capacidades que ganes.",
+    "src": "dad04137",
     "status": "draft"
   }
 }

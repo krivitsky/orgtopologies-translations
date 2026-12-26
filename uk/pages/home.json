@@ -162,9 +162,9 @@
     "status": "draft"
   },
   "why.cta.label": {
-    "en": "Strategic AI Adoption →",
-    "text": "Стратегічне впровадження ШІ →",
-    "src": "d921bca1",
+    "en": "How to Adopt AI Strategically →",
+    "text": "Як упроваджувати ШІ стратегічно →",
+    "src": "09c00190",
     "status": "draft"
   },
   "why.heading": {
@@ -192,9 +192,9 @@
     "status": "draft"
   },
   "why.paragraphs.1": {
-    "en": "Inside narrow [mandates](term:mandate), **AI speeds up each individual and team** while the system stays stuck: more motion, more output, same performance.",
-    "text": "У вузьких [мандатах](term:mandate) **ШІ прискорює кожну людину й команду**, а система стоїть на місці: більше руху, більше випуску, та сама продуктивність.",
-    "src": "06ac21cb",
+    "en": "Inside narrow [mandates](term:mandate), **AI speeds up each individual and team** while the system stays stuck: more motion, more output, more cost, same performance.",
+    "text": "У вузьких [мандатах](term:mandate) **ШІ прискорює кожну людину й команду**, а система стоїть на місці: більше руху, більше випуску, більше витрат, та сама продуктивність.",
+    "src": "7651d8ae",
     "status": "draft"
   },
   "why.paragraphs.2": {
@@ -204,9 +204,9 @@
     "status": "draft"
   },
   "why.paragraphs.3": {
-    "en": "**Org Topologies** guides [strategic AI adoption](term:strategic-ai). Don’t let AI amplify your historical limitations. First redesign your organization with org models that fit the agentic age, then let AI amplify that.",
-    "text": "**Org Topologies** — орієнтир для [стратегічного впровадження ШІ](term:strategic-ai). Не дайте ШІ посилити обмеження, що дісталися вам від минулого. Спершу перепроєктуйте організацію за організаційними моделями, що пасують агентній добі, і лише тоді дайте ШІ її підсилити.",
-    "src": "687adb0c",
+    "en": "That is why **Org Topologies** calls for [strategic AI adoption](term:strategic-ai). Sprinkling AI licenses over old structures and hoping for a miracle won’t do it. Start by redesigning your organization with org models that fit the agentic age, then let AI amplify the new capabilities you gain.",
+    "text": "Тому **Org Topologies** закликає до [стратегічного впровадження ШІ](term:strategic-ai). Посипати старі структури ліцензіями на ШІ й сподіватися на диво не допоможе. Почніть із перепроєктування організації за організаційними моделями, що пасують агентній добі, а потім дайте ШІ підсилити нові здатності, які ви здобудете.",
+    "src": "dad04137",
     "status": "draft"
   }
 }
